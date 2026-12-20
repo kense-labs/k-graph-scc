@@ -1,6 +1,6 @@
 # k-graph-scc
 
-K0767 · 强连通分量 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K0767 · 强连通分量 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 有向图强连通分量(SCC)分解器，经由 Floyd-Warshall 互达闭包精确划分强连通分量并统计分量数与最大分量规模。
 
@@ -11,7 +11,7 @@ K0767 · 强连通分量 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import graph_scc;`：
 
 ```sh
-k add kense-labs/k-graph-scc --version "^0.1.0"
+k add kense-labs/k-graph-scc --version "^0.1.1"
 k lock
 k audit
 ```
