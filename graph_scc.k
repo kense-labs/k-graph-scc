@@ -1,7 +1,7 @@
 namespace graph_scc;
 
 import std;
-import .internal.core;
+import .internal.graph_scc_core;
 
 struct SccReport {
     ok:        bool = false,
@@ -20,7 +20,7 @@ fn components(adj: const bool[:], n: i64) -> SccReport {
         return SccReport { ok: false, rc: 1, scc_count: 0, max_size: 0 };
     }
     var reach: bool[64] = [false; 64];
-    core::closure(adj, n, reach[..]);
+    graph_scc_core::closure(adj, n, reach[..]);
     var seen: bool[8] = [false; 8];
     var sccs: i64     = 0;
     var best: i64     = 0;

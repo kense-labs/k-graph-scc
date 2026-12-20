@@ -1,6 +1,6 @@
 package {
     name = "graph_scc"
-    version = "0.1.0"
+    version = "0.1.1"
     license = "MIT"
     edition = "2026"
     description = "K0767 K 强连通分量 (数据与存储 / 图与路径)"

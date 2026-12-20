@@ -1,4 +1,4 @@
-namespace core;
+namespace graph_scc_core;
 
 import std;
 
