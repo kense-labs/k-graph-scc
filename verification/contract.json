@@ -1,0 +1,8 @@
+{
+  "scope": "有向图强连通分量(SCC)分解器，经由 Floyd-Warshall 互达闭包精确划分强连通分量并统计分量数与最大分量规模。",
+  "domain": "节点数 0..3 与 3 节点有向环/链拓扑共 24 组强连通分量分解。",
+  "mutant": [
+    "                if reach[i * 8 + j] && reach[j * 8 + i] {",
+    "                if reach[i * 8 + j] || reach[j * 8 + i] {"
+  ]
+}
