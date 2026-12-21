@@ -10,12 +10,12 @@ struct SccReport {
     max_size:  i64  = 0,
 }
 
-fn scc_diagnostic(rc: i64) -> const u8[:] {
+inline fn scc_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     return "invalid graph vertex count";
 }
 
-fn components(adj: const bool[:], n: i64) -> SccReport {
+inline fn components(adj: const bool[:], n: i64) -> SccReport {
     if n <= 0 || n > 8 || adj.len < 64 {
         return SccReport { ok: false, rc: 1, scc_count: 0, max_size: 0 };
     }

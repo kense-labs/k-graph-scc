@@ -2,7 +2,7 @@ namespace graph_scc_core;
 
 import std;
 
-fn closure(adj: const bool[:], n: i64, reach: bool[:]) {
+inline fn closure(adj: const bool[:], n: i64, reach: bool[:]) {
     for i in 0..n {
         for j in 0..n { reach[i * 8 + j] = adj[i * 8 + j] || i == j; }
     }
